@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Vector DB data (keep the folder, ignore contents)
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
